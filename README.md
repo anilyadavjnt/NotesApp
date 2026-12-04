@@ -34,6 +34,7 @@ Built with Swift and UIKit, NotesApp features a clean interface with a beautiful
 
 <img width="300" height="550" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-03 at 23 22 38" src="https://github.com/user-attachments/assets/b2f7c5c7-cae4-4abe-b102-ce0c5a13f4ca" />
 
+<img width="300" height="550" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-03 at 23 22 44" src="https://github.com/user-attachments/assets/048bfd72-fdaa-40b9-927c-26de3165bfb9" />
 
 ## 🚀 Getting Started
 
@@ -64,7 +65,7 @@ Built with Swift and UIKit, NotesApp features a clean interface with a beautiful
 
 #Swift #iOSDevelopment #UIKit #Xcode #NotesApp
 
-<img width="300" height="550" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-03 at 23 22 44" src="https://github.com/user-attachments/assets/048bfd72-fdaa-40b9-927c-26de3165bfb9" />
+
 
 
 
