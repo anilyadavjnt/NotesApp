@@ -64,4 +64,3 @@ Built with Swift and UIKit, NotesApp features a clean interface with a beautiful
 ⭐ If you like this project, please give it a star!
 
 #Swift #iOSDevelopment #UIKit #Xcode #NotesApp
-
